@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocolo 7 Dias — Dê Adeus ao Inchaço aos 40+</title>
+<meta name="description" content="O método natural de 7 dias para reduzir o inchaço, sem dietas restritivas. Feito para mulheres 40+.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B2545;
+    --navy-soft:#1B3A63;
+    --blush:#F4C2C2;
+    --blush-deep:#E9A2A8;
+    --off-white:#FAFAFA;
+    --ink-soft:#4A5568;
+    --radius:20px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--off-white);
+    color:var(--navy);
+    font-family:'Nunito Sans', sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%; display:block;}
+  h1,h2,h3{
+    font-family:'Playfair Display', serif;
+    color:var(--navy);
+    line-height:1.18;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit;}
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+  .wrap-wide{max-width:1040px; margin:0 auto; padding:0 24px;}
+  section{padding:64px 0;}
+  .eyebrow{
+    display:inline-block;
+    font-weight:800;
+    font-size:13px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--blush-deep);
+    background:rgba(244,194,194,0.25);
+    padding:7px 16px;
+    border-radius:100px;
+    margin-bottom:20px;
+  }
+  .center{text-align:center;}
+
+  .btn-cta{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    background:var(--navy);
+    color:var(--blush);
+    font-weight:800;
+    font-size:18px;
+    letter-spacing:0.01em;
+    padding:22px 38px;
+    border-radius:100px;
+    border:none;
+    cursor:pointer;
+    text-decoration:none;
+    width:100%;
+    max-width:480px;
+    text-align:center;
+    box-shadow:0 16px 34px -12px rgba(11,37,69,0.45);
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-cta:hover{
+    background:var(--navy-soft);
+    transform:translateY(-3px);
+    box-shadow:0 20px 40px -12px rgba(11,37,69,0.55);
+  }
+  .btn-cta .arrow{transition:transform .2s ease;}
+  .btn-cta:hover .arrow{transform:translateX(4px);}
+  .cta-sub{
+    margin-top:14px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+  }
+  .cta-block{display:flex; flex-direction:column; align-items:center; margin:0 auto;}
+
+  header{
+    padding:20px 0;
+    text-align:center;
+  }
+  .brand{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:20px;
+    color:var(--navy);
+    letter-spacing:0.01em;
+  }
+  .brand span{color:var(--blush-deep);}
+
+  .hero{padding:24px 0 56px;}
+  .hero h1{
+    font-size:clamp(32px, 6.2vw, 46px);
+    margin-bottom:22px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--blush-deep);
+    -webkit-text-stroke:0.3px var(--navy);
+  }
+  .hero p.sub{
+    font-size:18.5px;
+    color:var(--ink-soft);
+    max-width:56ch;
+    margin:0 auto 34px;
+  }
+  .hero-badges{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:14px;
+    margin-top:28px;
+    font-size:13px;
+    font-weight:700;
+    color:var(--navy-soft);
+  }
+  .hero-badges span{
+    display:flex; align-items:center; gap:6px;
+    background:#fff;
+    border:1.5px solid rgba(244,194,194,0.6);
+    padding:9px 16px;
+    border-radius:100px;
+  }
+  .hero-badges svg{width:15px; height:15px; color:var(--blush-deep); flex-shrink:0;}
+
+  .problem{background:#fff;}
+  .problem h2{font-size:clamp(26px,4.4vw,34px); margin-bottom:20px;}
+  .problem p{color:var(--ink-soft); margin-bottom:18px; font-size:17px;}
+  .problem p:last-of-type{margin-bottom:0;}
+  .problem strong{color:var(--navy);}
+  .problem-quote{
+    margin-top:32px;
+    background:rgba(244,194,194,0.18);
+    border-left:4px solid var(--blush-deep);
+    padding:22px 24px;
+    border-radius:0 14px 14px 0;
+    font-family:'Playfair Display', serif;
+    font-style:italic;
+    font-size:19px;
+    color:var(--navy);
+  }
+
+  .solution h2{font-size:clamp(26px,4.4vw,34px); margin-bottom:20px;}
+  .solution p{color:var(--ink-soft); margin-bottom:16px; font-size:17px;}
+  .solution-pillars-intro{font-weight:800; color:var(--navy); margin-top:30px; font-size:16px;}
+
+  .pillars{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+    margin-top:26px;
+  }
+  @media(min-width:680px){ .pillars{grid-template-columns:repeat(3,1fr);} }
+  .pillar-card{
+    background:#fff;
+    border:1.5px solid rgba(244,194,194,0.5);
+    border-radius:18px;
+    padding:30px 26px;
+    text-align:center;
+  }
+  .pillar-num{
+    width:46px; height:46px;
+    border-radius:50%;
+    background:var(--navy);
+    color:var(--blush);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:19px;
+    margin:0 auto 18px;
+  }
+  .pillar-card h3{font-size:19px; margin-bottom:10px;}
+  .pillar-card p{font-size:15px; color:var(--ink-soft);}
+
+  .testimonials{background:#fff;}
+  .testimonials h2{font-size:clamp(26px,4.4vw,34px); text-align:center; margin-bottom:10px;}
+  .testimonials .sub-t{text-align:center; color:var(--ink-soft); margin-bottom:40px; font-size:16px;}
+  .faq-list{
+    max-width:640px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .faq-item{
+    background:var(--off-white);
+    border:1.5px solid rgba(244,194,194,0.5);
+    border-radius:16px;
+    padding:20px 24px;
+  }
+  .faq-item summary{
+    font-weight:800;
+    font-size:16px;
+    color:var(--navy);
+    cursor:pointer;
+    list-style:none;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{
+    content:'+';
+    font-family:'Playfair Display', serif;
+    font-size:22px;
+    color:var(--blush-deep);
+    flex-shrink:0;
+    transition:transform .2s ease;
+  }
+  .faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-item p{
+    font-size:15px;
+    color:var(--ink-soft);
+    margin-top:12px;
+  }
+
+  .final-cta{text-align:center;}
+  .final-cta h2{font-size:clamp(26px,4.6vw,36px); margin-bottom:16px;}
+  .final-cta p.pre-cta{color:var(--ink-soft); font-size:17px; max-width:52ch; margin:0 auto 34px;}
+  .guarantee{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    margin-top:26px;
+    font-size:13.5px;
+    font-weight:700;
+    color:var(--navy-soft);
+  }
+  .guarantee svg{width:20px; height:20px; color:var(--blush-deep); flex-shrink:0;}
+
+  footer{
+    padding:36px 24px 100px;
+    text-align:center;
+  }
+  footer p{
+    font-size:12px;
+    color:#A0AEC0;
+    max-width:560px;
+    margin:6px auto;
+    line-height:1.6;
+  }
+
+  .float-wa{
+    position:fixed; right:18px; bottom:18px; z-index:60;
+    width:58px; height:58px; border-radius:50%;
+    background:#25D366;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 12px 26px -8px rgba(37,211,102,0.6);
+    animation:pulse 2.6s infinite;
+    text-decoration:none;
+  }
+  .float-wa svg{width:27px; height:27px; fill:#fff;}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.4), 0 12px 26px -8px rgba(37,211,102,0.6);}
+    70%{box-shadow:0 0 0 13px rgba(37,211,102,0), 0 12px 26px -8px rgba(37,211,102,0.6);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0), 0 12px 26px -8px rgba(37,211,102,0.6);}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important;}
+  }
+
+  ::selection{background:var(--blush); color:var(--navy);}
+  a:focus-visible, button:focus-visible{outline:2.5px solid var(--navy-soft); outline-offset:3px;}
+
+  @media(max-width:520px){
+    section{padding:48px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">Protocolo 7 Dias <span>•</span> 40+</div>
+</header>
+
+<section class="hero">
+  <div class="wrap center">
+    <span class="eyebrow">Método natural · sem dietas restritivas</span>
+    <h1>Seu corpo não está "preguiçoso" depois dos 40. Ele só pede um <em>novo protocolo</em>.</h1>
+    <p class="sub">Se você acorda inchada, sente a roupa mais apertada no fim do dia e já tentou de tudo sem resultado — o problema não é força de vontade. É hormônio, metabolismo e inflamação. E isso tem solução em 7 dias.</p>
+
+    <div class="cta-block">
+      <a class="btn-cta" href="https://pay.kiwify.com.br/4y7Ctzd">
+        QUERO COMEÇAR MEU PROTOCOLO AGORA <span class="arrow">→</span>
+      </a>
+      <p class="cta-sub">Acesso imediato · sem dietas malucas · feito para o corpo 40+</p>
+    </div>
+
+    <div class="hero-badges">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Sem restrição radical</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Resultados em 7 dias</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Feito para 40+</span>
+    </div>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap">
+    <span class="eyebrow">Vamos falar a verdade</span>
+    <h2>Depois dos 40, o seu corpo joga com outras regras.</h2>
+    <p>Entre os 40 e os 50, a queda gradual do estrogênio muda a forma como o seu corpo lida com <strong>líquidos, açúcar e gordura</strong>. O metabolismo desacelera, a digestão fica mais lenta e o intestino passa a reter mais do que deveria. O resultado? Aquela sensação de barriga estufada, peso nas pernas e roupas que apertam mesmo sem você ter comido "errado".</p>
+    <p>E o pior: quanto mais você tenta resolver com dietas restritivas e jejuns extremos, mais o corpo entende que precisa <strong>guardar reservas</strong> — e o inchaço volta ainda mais teimoso.</p>
+    <p>Não é falta de disciplina. É um corpo em transição hormonal pedindo um cuidado diferente do que funcionava aos 25.</p>
+    <div class="problem-quote">"Eu não estava gorda. Eu estava inflamada — e ninguém nunca tinha me explicado a diferença."</div>
+  </div>
+</section>
+
+<section class="solution">
+  <div class="wrap">
+    <span class="eyebrow">A virada</span>
+    <h2>O Protocolo 7 Dias trabalha com o seu corpo, não contra ele.</h2>
+    <p>É um método simples de <strong>desinflamação natural</strong>, criado especificamente para o metabolismo 40+. Em vez de cortar tudo de uma vez, ele reorganiza três áreas que realmente causam o inchaço: hidratação estratégica, alimentos anti-inflamatórios do dia a dia e o equilíbrio do seu sistema nervoso — porque estresse também incha.</p>
+    <p>Em 7 dias, o objetivo é sentir a diferença na cintura da calça, no ânimo ao acordar e no olhar no espelho — sem contar calorias e sem passar fome.</p>
+    <p class="solution-pillars-intro">O protocolo se apoia em 3 pilares:</p>
+
+    <div class="pillars">
+      <div class="pillar-card">
+        <div class="pillar-num">1</div>
+        <h3>Alimentação Anti-inflamatória</h3>
+        <p>Trocas simples no seu prato para reduzir a retenção de líquido e a inflamação silenciosa, sem cortar grupos alimentares inteiros.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">2</div>
+        <h3>Movimento Estratégico</h3>
+        <p>Exercícios curtos e específicos para ativar a circulação e o intestino — nada de treinos exaustivos que seu corpo não pede agora.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">3</div>
+        <h3>Equilíbrio Emocional</h3>
+        <p>Práticas rápidas para reduzir o cortisol (hormônio do estresse), um dos maiores vilões silenciosos do inchaço depois dos 40.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="wrap">
+    <h2 class="center">Perguntas frequentes</h2>
+    <p class="sub-t">Tudo o que você precisa saber antes de começar.</p>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Vou precisar fazer dieta restritiva ou passar fome?</summary>
+        <p>Não. O protocolo trabalha com trocas estratégicas e hidratação — não com cortes radicais. A ideia é reduzir a inflamação, não a quantidade de comida no seu prato.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Em quanto tempo eu sinto diferença?</summary>
+        <p>O protocolo foi desenhado para 7 dias. Muitas mulheres relatam sentir menos peso e inchaço já nos primeiros dias, à medida que aplicam os 3 pilares do método.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso de equipamento ou academia?</summary>
+        <p>Não. O pilar "Movimento Estratégico" usa exercícios curtos que podem ser feitos em casa, sem equipamento.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Funciona mesmo depois dos 40, com o metabolismo mais lento?</summary>
+        <p>Sim — o protocolo foi criado justamente pensando nas mudanças hormonais e metabólicas dessa fase, e não é uma adaptação de método para o público mais jovem.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Como recebo o material após a compra?</summary>
+        <p>O acesso é liberado de forma imediata e digital assim que a compra é confirmada.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <span class="eyebrow">Chegou a hora</span>
+    <h2>Você não precisa esperar o próximo "segunda-feira" para se sentir bem no seu corpo.</h2>
+    <p class="pre-cta">O Protocolo 7 Dias começa quando você decidir — e os primeiros sinais de alívio podem aparecer já nos primeiros dias.</p>
+    <div class="cta-block">
+      <a class="btn-cta" href="https://pay.kiwify.com.br/4y7Ctzd">
+        QUERO COMEÇAR MEU PROTOCOLO AGORA <span class="arrow">→</span>
+      </a>
+      <p class="cta-sub">Acesso imediato após a confirmação da compra</p>
+    </div>
+    <div class="guarantee">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
+      Compra 100% segura · ambiente protegido
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Protocolo 7 Dias — conteúdo educativo sobre hábitos alimentares e bem-estar. Não substitui acompanhamento médico ou nutricional individualizado. Resultados podem variar de pessoa para pessoa.</p>
+  <p>© Protocolo 7 Dias. Todos os direitos reservados.</p>
+</footer>
+
+<a class="float-wa" id="wa-float" href="#" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.4c.1-.1.1-.3 0-.4S9.4 7 9.1 6.5s-.5-.4-.7-.4h-.6a1.1 1.1 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.4 4.6a6 6 0 0 0 2.5.5 2.1 2.1 0 0 0 1.4-1 1.7 1.7 0 0 0 .1-1c-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<script>
+  const WHATSAPP_NUMBER = "5547991398901";
+  const DEFAULT_MESSAGE = "Olá! Tenho uma dúvida sobre o Protocolo 7 Dias.";
+
+  const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(DEFAULT_MESSAGE)}`;
+  document.getElementById("wa-float").setAttribute("href", waLink);
+  document.getElementById("wa-float").setAttribute("target", "_blank");
+  document.getElementById("wa-float").setAttribute("rel", "noopener");
+</script>
+
+</body>
+</html>
